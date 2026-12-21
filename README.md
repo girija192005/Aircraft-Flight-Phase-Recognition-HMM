@@ -56,3 +56,10 @@ Gaussian Hidden Markov Model (GaussianHMM)
 
 ## Conclusion
 This project demonstrates how Hidden Markov Models can analyse sequential aircraft data and identify patterns associated with flight phases.
+## Visualizations
+
+### 1. Aircraft Vertical Rate
+![Vertical Rate](images/vertical_rate.png)
+
+### 2. HMM Flight Phase Prediction
+![HMM Prediction](images/hmm_prediction.png)
